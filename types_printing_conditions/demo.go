@@ -76,4 +76,27 @@ func main() {
 	default:
 		fmt.Println("no hits")
 	}
+
+	for idx := 0; idx < 10; idx++ {
+		fmt.Println(idx)
+
+	}
+
+	idx := 0
+	for idx < 2 {
+		fmt.Println(idx)
+		idx += 1
+	}
+
+	str := "hello world"
+
+	//this accesses 4 bytes at at ime
+	for _, char := range str {
+		fmt.Printf("%c", char)
+	}
+
+	//this accesses one byte at a time, no good for strings with non-ascii characters
+	for idx := 0; idx < len(str); idx++ {
+		fmt.Printf("%c", str[idx])
+	}
 }

@@ -57,3 +57,15 @@ switch:
     automatically breaks when first case is finished
     no need to switch on a certain variable, you can switch on conditions, becomes if else block 
     to follow through with other cases, just write fallthrough in each case where you want fall through
+
+
+loops:
+    no while, use a for with condition 
+    looping over a string:
+        str[0], you can access it, but you can't set it to some var 
+        we get integer represetnation of the char when you do that 
+        strings are slices of bytes
+        when you access an index of a string you get a byte/uint8 type back
+        so to get character you convert it to a string
+        you don't reallt want to get bytes
+        ascii uses bytes for encoding, utf-8 expands on this, uses 4 bytes
